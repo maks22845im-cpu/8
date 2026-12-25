@@ -1,0 +1,220 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.page-content {
+    text-align: center;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.page-content h1 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.page-content p {
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.modal-box {
+    background-color: #ffffff;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 420px;
+    padding: 15px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.modal-header h2 {
+    font-size: 18px;
+    color: #222222;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    color: #666666;
+    cursor: pointer;
+}
+
+.form-group {
+    margin-bottom: 8px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: none;
+    height: 46px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 2px;
+}
+
+.checkbox-group label {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 0;
+    line-height: 1.2;
+}
+
+.status-message {
+    font-size: 13px;
+    margin: 6px 0;
+    min-height: 18px;
+    text-align: center;
+}
+
+.status-message.success {
+    color: #1e7e34;
+}
+
+.status-message.error {
+    color: #c82333;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #28a745;
+    color: #ffffff;
+    border: none;
+    padding: 8px 15px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn-submit:hover {
+    background-color: #218838;
+}
+
+.btn-submit:disabled {
+    background-color: #8fd19e;
+    cursor: not-allowed;
+}
+
+/* Компактные стили для смартфонов, чтобы форма помещалась без прокрутки */
+@media (max-height: 650px), (max-width: 480px) {
+    .modal-box {
+        padding: 10px 12px;
+    }
+
+    .modal-header {
+        margin-bottom: 6px;
+    }
+
+    .modal-header h2 {
+        font-size: 16px;
+    }
+
+    .form-group {
+        margin-bottom: 5px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+        margin-bottom: 2px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="tel"],
+    .form-group textarea {
+        padding: 4px 6px;
+        font-size: 13px;
+    }
+
+    .form-group textarea {
+        height: 38px;
+    }
+
+    .btn-submit {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
